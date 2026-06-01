@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Módulo con BigQueryUploader para subir datos a BigQuery."""
 
 from typing import Optional, List

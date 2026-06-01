@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Módulo con ChessApiDownloader para descargar datos de Chess.com usando una API REST."""
 from typing import Any, Dict, List
 

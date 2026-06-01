@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Script principal que descarga datos de Chess.com y los sube a BigQuery."""
 
 import os
